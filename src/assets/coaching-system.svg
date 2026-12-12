@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="845" viewBox="0 0 1200 845">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#dfeae7"/>
+      <stop offset="1" stop-color="#92bcb4"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="18" flood-color="#17313a" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="845" fill="url(#bg)"/>
+  <circle cx="112" cy="96" r="150" fill="#18776f" opacity=".08"/>
+  <circle cx="1090" cy="770" r="220" fill="#fbfaf6" opacity=".32"/>
+  <g filter="url(#shadow)">
+    <rect x="92" y="86" rx="26" width="1016" height="672" fill="#fdfcf8"/>
+    <rect x="92" y="86" rx="26" width="1016" height="78" fill="#172a3a"/>
+    <circle cx="132" cy="125" r="8" fill="#63bba9"/>
+    <circle cx="159" cy="125" r="8" fill="#f4c66c"/>
+    <circle cx="186" cy="125" r="8" fill="#fdfcf8" opacity=".5"/>
+  </g>
+  <rect x="92" y="164" width="224" height="594" fill="#eef4f1"/>
+  <rect x="130" y="210" rx="10" width="148" height="44" fill="#18776f"/>
+  <g fill="#172a3a" font-family="Arial, sans-serif">
+    <text x="155" y="238" fill="#fff" font-size="17" font-weight="700">Dashboard</text>
+    <text x="130" y="307" font-size="16">Students</text>
+    <text x="130" y="355" font-size="16">Courses</text>
+    <text x="130" y="403" font-size="16">Attendance</text>
+    <text x="130" y="451" font-size="16">Payments</text>
+  </g>
+  <text x="354" y="222" fill="#172a3a" font-family="Arial, sans-serif" font-size="28" font-weight="700">Institute Overview</text>
+  <g>
+    <rect x="354" y="258" rx="16" width="206" height="126" fill="#edf3f0"/>
+    <rect x="582" y="258" rx="16" width="206" height="126" fill="#edf3f0"/>
+    <rect x="810" y="258" rx="16" width="206" height="126" fill="#edf3f0"/>
+  </g>
+  <g fill="#66727a" font-family="Arial, sans-serif" font-size="15">
+    <text x="378" y="300">STUDENTS</text>
+    <text x="606" y="300">COURSES</text>
+    <text x="834" y="300">ATTENDANCE</text>
+  </g>
+  <g fill="#172a3a" font-family="Arial, sans-serif" font-size="36" font-weight="700">
+    <text x="378" y="352">1,248</text>
+    <text x="606" y="352">32</text>
+    <text x="834" y="352">94%</text>
+  </g>
+  <rect x="354" y="420" rx="16" width="662" height="288" fill="#f7f9f7"/>
+  <text x="386" y="463" fill="#172a3a" font-family="Arial, sans-serif" font-size="19" font-weight="700">Student records</text>
+  <g stroke="#dde4df" stroke-width="2">
+    <line x1="386" y1="492" x2="984" y2="492"/>
+    <line x1="386" y1="552" x2="984" y2="552"/>
+    <line x1="386" y1="612" x2="984" y2="612"/>
+  </g>
+  <g fill="#66727a" font-family="Arial, sans-serif" font-size="15">
+    <text x="386" y="526">Aarav Patil</text>
+    <text x="386" y="586">Diya Sharma</text>
+    <text x="386" y="646">Rohan Desai</text>
+  </g>
+  <g fill="#18776f" font-family="Arial, sans-serif" font-size="14" font-weight="700">
+    <rect x="844" y="508" rx="12" width="140" height="30" fill="#dcebe6"/>
+    <rect x="844" y="568" rx="12" width="140" height="30" fill="#dcebe6"/>
+    <rect x="844" y="628" rx="12" width="140" height="30" fill="#dcebe6"/>
+  </g>
+  <g fill="#18776f" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">
+    <text x="914" y="528">ACTIVE</text>
+    <text x="914" y="588">ACTIVE</text>
+    <text x="914" y="648">ACTIVE</text>
+  </g>
+</svg>
